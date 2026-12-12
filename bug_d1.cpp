@@ -2,7 +2,7 @@
 
 int countAtLeast(int value, int threshold) {
     int count = 0;
-    if (value > threshold) {
+    if (value >= threshold) {
         ++count;
     }
     return count;
